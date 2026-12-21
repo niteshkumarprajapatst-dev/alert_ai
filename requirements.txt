@@ -1,0 +1,14 @@
+numpy
+opencv-python
+pandas
+Pillow
+streamlit
+ultralytics
+geopy
+folium
+streamlit-folium
+plotly
+python-dotenv
+requests
+scipy
+matplotlib
